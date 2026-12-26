@@ -1,6 +1,6 @@
 {
   "username": "dhruv-bamal",
-  "fetched_at_utc": "2026-12-25T10:47:51.566056+00:00",
+  "fetched_at_utc": "2026-12-26T10:17:50.447861+00:00",
   "source": "https://github.com/users/dhruv-bamal/contributions",
   "summary": {
     "contributions_365_days": 1070,
@@ -9,10 +9,6 @@
     "followers": 22
   },
   "daily": [
-    {
-      "date": "2025-12-26",
-      "contributions": 0
-    },
     {
       "date": "2025-12-27",
       "contributions": 0
@@ -1468,13 +1464,17 @@
     {
       "date": "2026-12-25",
       "contributions": 3
+    },
+    {
+      "date": "2026-12-26",
+      "contributions": 0
     }
   ],
   "weekly": [
     {
       "week_start": "2025-12-22",
       "contributions": 0,
-      "days": 3
+      "days": 2
     },
     {
       "week_start": "2025-12-29",
@@ -1734,7 +1734,7 @@
     {
       "week_start": "2026-12-21",
       "contributions": 16,
-      "days": 5
+      "days": 6
     }
   ]
 }
